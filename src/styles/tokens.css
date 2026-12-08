@@ -1,0 +1,65 @@
+/* ─────────────────────────────────────────────────────────────
+   Design tokens — light-only neumorphism
+   ───────────────────────────────────────────────────────────── */
+
+:root {
+  color-scheme: light;
+
+  /* Surface + ink */
+  --surface: #e0e5ec;
+  --surface-2: #e9eef5;
+  --surface-sunken: #d8dee9;
+  --card: #e0e5ec;
+
+  --ink: #16202f;
+  --ink-2: #46536a;
+  --ink-3: #4e5b72;
+  --ink-4: #55627a;
+
+  /* Accent */
+  --accent: #2a51e0;
+  --accent-ink: #1d3fc4;
+  --accent-soft: rgba(47, 92, 246, 0.1);
+  --accent-2: #086b5a;
+  --accent-2-soft: rgba(8, 107, 90, 0.12);
+  --warn: #c07a12;
+  --warn-soft: rgba(192, 122, 18, 0.12);
+
+  /* Neumorphic light and shadow sources */
+  --neu-dark: rgba(163, 177, 198, 0.75);
+  --neu-light: rgba(255, 255, 255, 0.95);
+  --neu-edge: rgba(255, 255, 255, 0.5);
+  --neu-edge-dark: rgba(22, 32, 47, 0.08);
+
+  --shadow-out-sm: 4px 4px 10px var(--neu-dark), -4px -4px 10px var(--neu-light);
+  --shadow-out: 9px 9px 20px var(--neu-dark), -9px -9px 20px var(--neu-light);
+  --shadow-out-lg: 18px 18px 38px var(--neu-dark), -16px -16px 34px var(--neu-light);
+  --shadow-in-sm: inset 3px 3px 7px var(--neu-dark), inset -3px -3px 7px var(--neu-light);
+  --shadow-in: inset 7px 7px 15px var(--neu-dark), inset -7px -7px 15px var(--neu-light);
+
+  --line: rgba(22, 32, 47, 0.08);
+  --line-strong: rgba(22, 32, 47, 0.14);
+
+  /* Geometry */
+  --r-xs: 10px;
+  --r-sm: 14px;
+  --r-md: 20px;
+  --r-lg: 28px;
+  --r-xl: 36px;
+  --r-pill: 999px;
+
+  --gap: clamp(16px, 2vw, 24px);
+  --pad-section: clamp(64px, 9vw, 128px);
+  --maxw: 1180px;
+  --nav-h: 68px;
+
+  /* Type */
+  --font-display: 'Manrope', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 0.68, 0.28, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.42s;
+}
